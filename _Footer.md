@@ -1,0 +1,1 @@
+Semmy is your personal solar energy monitor. It was created by [Roderick van Domburg](https://www.vandomburg.net/) and is licensed under the terms of the [MIT License](https://github.com/roderickvd/semmy/blob/master/LICENSE).
